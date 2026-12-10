@@ -1,20 +1,20 @@
 {
-  "name": "sibilant",
-  "package": "sibilant",
-  "version": "1.0.0",
-  "title": "مكتبة sibilant للغة APL",
-  "description": "مكتبة sibilant للغة APL. كلمات عربية للغة APL تلف حزمة sibilant.",
-  "entry": "sibilant_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sibilant"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sibilant"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sibilant"
+ "name": "sibilant",
+ "package": "sibilant",
+ "version": "1.0.0",
+ "title": "مكتبة sibilant للغة APL",
+ "description": "التواصل الصوتي عبر VoIP بأسماء عربية: حزم RTP والترميز.",
+ "entry": "sibilant_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sibilant"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sibilant"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sibilant"
 }
